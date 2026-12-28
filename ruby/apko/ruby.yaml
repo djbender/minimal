@@ -11,7 +11,7 @@ contents:
     - wolfi-baselayout
 
     # Ruby from Wolfi (CVE-patched)
-    - ruby-4.0
+    - ruby-4.1
     - ruby4.0-bundler
 
     # Core runtime dependencies
